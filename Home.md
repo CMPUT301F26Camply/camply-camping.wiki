@@ -1,12 +1,12 @@
 ## Welcome to the camply-camping wiki!
 
 ### Team Members:
-Filip Kosmajac - fkosmajac
-Laviza Nofal - no-viza
-Yifan Zhou - WhiteOnion157
-Ayesha Junaid - junaidayesha92-code
-Khoi Nguyen Xuan - Khoi-Nguyen-Xuan
-Nguyen Hoang Long Dinh - nguyenh2-debug
+* Filip Kosmajac - fkosmajac
+* Laviza Nofal - no-viza
+* Yifan Zhou - WhiteOnion157
+* Ayesha Junaid - junaidayesha92-code
+* Khoi Nguyen Xuan - Khoi-Nguyen-Xuan
+* Nguyen Hoang Long Dinh - nguyenh2-debug
 
 ### Project Part 2 Deliverables
 * User Interface Mockup
