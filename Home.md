@@ -9,4 +9,4 @@
 * Nguyen Hoang Long Dinh - nguyenh2-debug
 
 ### Project Part 2 Deliverables
-* [User Interface Mockups]https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups
+* User Interface Mockupshttps://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups
