@@ -1,6 +1,6 @@
 ##Story Board Screen Descriptions
 
-<img width="501" height="927" alt="image" src="https://github.com/user-attachments/assets/d2845768-9186-4d51-8347-6d50c9848e65" />
+<img width="200" height="500" alt="image" src="https://github.com/user-attachments/assets/d2845768-9186-4d51-8347-6d50c9848e65" />
 
 <img width="540" height="954" alt="image" src="https://github.com/user-attachments/assets/ecd307ff-a07f-44f7-b7a0-81957690c247" />
 
