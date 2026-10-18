@@ -27,7 +27,4 @@
 
 
 ## User Storyboard Sequences
-<img width="800" height="314" alt="login_admin" src="https://github.com/user-attachments/assets/357938ac-5623-4b80-886e-f9ae37a51bc1" />
-
-<img width="843" height="374" alt="Untitled" src="https://github.com/user-attachments/assets/5313cf45-3a01-4b57-81b6-fd9564f632d0" />
-
+[admin_sb.pdf](https://github.com/user-attachments/files/33616280/admin_sb.pdf)
