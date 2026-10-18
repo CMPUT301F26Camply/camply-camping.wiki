@@ -26,13 +26,7 @@
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/16b70371-ff11-432c-8d00-655d6beb2b87" />
 
 
-
-
-
-
-
-
-
+## User Storyboard Sequences
 
 
 
