@@ -28,3 +28,4 @@
 
 ## User Storyboard Sequences
 [admin_sb.pdf](https://github.com/user-attachments/files/33616280/admin_sb.pdf)
+<img width="843" height="374" alt="Untitled" src="https://github.com/user-attachments/assets/6cc2fd46-75d4-4f69-94d2-5aca02da5d5c" />
