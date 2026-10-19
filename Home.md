@@ -15,5 +15,6 @@
 ### Project Part 2 Deliverables
 
 - [Product Backlog](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Product-Backlog)
+- [[Halfway Implementation Plan]]
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
 - [[CRC Cards]]
