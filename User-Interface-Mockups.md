@@ -28,5 +28,5 @@
 
 ## User Storyboard Sequences
 
-<img width="6580" height="2812" alt="admin_flow_1" src="https://github.com/user-attachments/assets/be818f72-bcd1-4940-89c6-a4c95741fc06" />
+<img width="800" height="360" alt="admin_flow_1" src="https://github.com/user-attachments/assets/be818f72-bcd1-4940-89c6-a4c95741fc06" />
 
