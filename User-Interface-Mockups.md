@@ -27,6 +27,5 @@
 
 
 ## User Storyboard Sequences
-* [admin_storyboard.pdf](https://github.com/user-attachments/files/33616393/admin_storyboard.pdf)
-* [campsite_owner_storyboard.pdf](https://github.com/user-attachments/files/33647183/campsite_owner_storyboard.pdf)
+<img width="1224" height="504" alt="Screenshot 2026-10-18 225701" src="https://github.com/user-attachments/assets/5520bd7c-5434-4525-b8ee-dcd8896fe9c5" />
 
