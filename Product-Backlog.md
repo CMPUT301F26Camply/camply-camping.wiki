@@ -1,7 +1,7 @@
 
 # Product Backlog
 
-The Camply product backlog is maintained in [GitHub Issues](https://github.com/CMPUT301F26Camply/camply-camping/issues). Each issue contains the official user story, our interpretation, acceptance criteria, story point estimate, risk level, and relevant dependencies or related stories.
+The Camply product backlog is maintained in [GitHub Issues](https://github.com/CMPUT301F26Camply/camply-camping/issues). Each issue contains the official user story, our interpretation, acceptance criteria, story point estimate, risk level, relevant dependencies or related stories, and halfway checkpoint labels.
 
 To track the current progress and status of each user story, visit our [GitHub Project Board](https://github.com/orgs/CMPUT301F26Camply/projects/1).
 
@@ -20,22 +20,22 @@ To track the current progress and status of each user story, visit our [GitHub P
 | [US&nbsp;01.02.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/42) | As an entrant, I want to leave the waiting list for a campsite lottery. |
 | [US&nbsp;01.03.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/43) | As an entrant, I want to receive a notification when I win the campsite lottery. |
 | [US&nbsp;01.03.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/44) | As an entrant, I want to receive a notification when I lose the campsite lottery. |
-| US&nbsp;01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. |
-| US&nbsp;01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. |
-| US&nbsp;01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. |
-| US&nbsp;01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. |
-| US&nbsp;01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. |
-| US&nbsp;01.06.01 | As an entrant, I want to view a list of my active reservations. |
-| US&nbsp;01.06.02 | As an entrant, I want to view a list of my past reservations. |
-| US&nbsp;01.07.01 | As an entrant, I want to cancel my campsite reservation. |
-| US&nbsp;01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. |
-| US&nbsp;01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. |
-| US&nbsp;01.08.01 | As an entrant, I want to delete my profile. |
-| US&nbsp;01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. |
-| US&nbsp;01.10.01 | As an entrant, I want to opt out of receiving notifications. |
-| US&nbsp;01.11.01 | As an entrant, I want to see the app policy and guidelines. |
-| US&nbsp;01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. |
-| US&nbsp;01.13.01 | As an entrant, I want to give a rating for a campsite. |
+| [US&nbsp;01.04.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/45) | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. |
+| [US&nbsp;01.04.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/46) | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. |
+| [US&nbsp;01.04.03](https://github.com/CMPUT301F26Camply/camply-camping/issues/47) | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. |
+| [US&nbsp;01.05.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/48) | As an entrant, I want to receive confirmation of my campsite reservation. |
+| [US&nbsp;01.05.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/49) | As an entrant, I want to receive reservation by notification or downloadable CSV. |
+| [US&nbsp;01.06.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/50) | As an entrant, I want to view a list of my active reservations. |
+| [US&nbsp;01.06.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/51) | As an entrant, I want to view a list of my past reservations. |
+| [US&nbsp;01.07.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/52) | As an entrant, I want to cancel my campsite reservation. |
+| [US&nbsp;01.07.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/53) | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. |
+| [US&nbsp;01.07.03](https://github.com/CMPUT301F26Camply/camply-camping/issues/54) | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. |
+| [US&nbsp;01.08.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/55) | As an entrant, I want to delete my profile. |
+| [US&nbsp;01.09.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/56) | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. |
+| [US&nbsp;01.10.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/57) | As an entrant, I want to opt out of receiving notifications. |
+| [US&nbsp;01.11.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/58) | As an entrant, I want to see the app policy and guidelines. |
+| [US&nbsp;01.12.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/59) | As an entrant, I want to view campsite details by scanning the promotional QR code. |
+| [US&nbsp;01.13.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/60) | As an entrant, I want to give a rating for a campsite. |
 
 [View all US 01 stories in GitHub Issues](https://github.com/CMPUT301F26Camply/camply-camping/issues?q=is%3Aissue+in%3Atitle+%22US+01%22)
 
