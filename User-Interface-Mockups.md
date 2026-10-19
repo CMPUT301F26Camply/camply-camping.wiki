@@ -27,6 +27,6 @@
 
 
 ## User Storyboard Sequences
-<img width="2184" height="933" alt="Screenshot 2026-10-18 230308" src="https://github.com/user-attachments/assets/b5d11c8e-d991-4fd3-8125-331cd92bdf1a" />
+<img width="1184" height="506" alt="Screenshot 2026-10-18 230308" src="https://github.com/user-attachments/assets/b5d11c8e-d991-4fd3-8125-331cd92bdf1a" />
 
 
