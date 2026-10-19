@@ -33,8 +33,8 @@
 <img width="800" height="300" alt="admin_flow_3" src="https://github.com/user-attachments/assets/fdded3da-28e4-4280-96c3-6ad95baf2d76" />
 <img width="800" height="360" alt="owner_1_login_signup" src="https://github.com/user-attachments/assets/f2c50f45-1a83-44c9-8799-20fd824cfae8" />
 <img width="800" height="360" alt="owner_2_waitlist" src="https://github.com/user-attachments/assets/e6ecbf68-7af5-4db2-be43-71381809d06a" />
-<img width="800" height="360" alt="owner_3_reservations" src="https://github.com/user-attachments/assets/da85b15c-779a-48b6-942b-60024e7d1954" />
+<img width="800" height="360" alt="owner_3_reservations" src="https://github.com/user-attachments/assets/7c145e63-be9f-4ce3-848b-39c9ac4269cc" />
 <img width="800" height="360" alt="owner_4_lottery_setup" src="https://github.com/user-attachments/assets/ea9f016f-a4ad-405e-bbed-20a2313216d0" />
-<img width="800" height="360" alt="owner_5_campsite_details" src="https://github.com/user-attachments/assets/500873d9-3073-4292-8bd7-8831cb7a2f87" />
+<img width="800" height="360" alt="owner_5_campsite_details" src="https://github.com/user-attachments/assets/4e38104b-4835-47de-a491-7e799c487c04" />
 
 
