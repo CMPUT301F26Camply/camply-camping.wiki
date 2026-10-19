@@ -27,6 +27,6 @@
 
 
 ## User Storyboard Sequences
-[admin_storyboard.pdf](https://github.com/user-attachments/files/33616393/admin_storyboard.pdf)
-[campsite_owner_storyboard.pdf](https://github.com/user-attachments/files/33647183/campsite_owner_storyboard.pdf)
+* [admin_storyboard.pdf](https://github.com/user-attachments/files/33616393/admin_storyboard.pdf)
+* [campsite_owner_storyboard.pdf](https://github.com/user-attachments/files/33647183/campsite_owner_storyboard.pdf)
 
