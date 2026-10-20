@@ -12,6 +12,10 @@
 | Nguyen Hoang Long Dinh | nguyenh2-debug |
 
 
+### Meetings
+
+- [[Meeting 1: October 10, 2026]]
+
 ### Project Part 2 Deliverables
 
 - [Product Backlog](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Product-Backlog)
