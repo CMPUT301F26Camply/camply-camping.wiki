@@ -25,9 +25,12 @@
 <img width="200" height="360" alt="Screenshot 2026-10-18 210426" src="https://github.com/user-attachments/assets/3f0c7dce-a637-432c-9d46-698cbb0b9c20" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/16b70371-ff11-432c-8d00-655d6beb2b87" />
 
+<p><img width="1000" alt="entrant-screen-descriptions-01" src="https://github.com/user-attachments/assets/ec5b32c6-e1b5-49c0-aa4b-7f4384b6ea0e" /></p>
+<p><img width="1000" alt="entrant-screen-descriptions-02" src="https://github.com/user-attachments/assets/f4086eca-5187-40fa-bd31-ec3287719e71" /></p>
+<p><img width="1000" alt="entrant-screen-descriptions-03" src="https://github.com/user-attachments/assets/84089a4f-a827-462a-b2a0-dee27643f18e" /></p>
+<p><img width="1000" alt="entrant-screen-descriptions-04" src="https://github.com/user-attachments/assets/3a89b9fc-ed60-450b-b132-b08136bb59b1" /></p>
 
 ## User Storyboard Sequences
-
 <img width="800" height="360" alt="admin_flow_1" src="https://github.com/user-attachments/assets/be818f72-bcd1-4940-89c6-a4c95741fc06" />
 <img width="800" height="200" alt="admin_flow_2" src="https://github.com/user-attachments/assets/0d2e0686-0390-48e4-ba3d-0c9d4dc26df9" />
 <img width="800" height="300" alt="admin_flow_3" src="https://github.com/user-attachments/assets/fdded3da-28e4-4280-96c3-6ad95baf2d76" />
@@ -37,4 +40,11 @@
 <img width="800" height="360" alt="owner_4_lottery_setup" src="https://github.com/user-attachments/assets/ea9f016f-a4ad-405e-bbed-20a2313216d0" />
 <img width="800" height="360" alt="owner_5_campsite_details" src="https://github.com/user-attachments/assets/4e38104b-4835-47de-a491-7e799c487c04" />
 
+<p><img width="800" alt="entrant-01-profile-setup" src="https://github.com/user-attachments/assets/0d00508c-fe52-491b-9a19-ebe2614af200" /></p>
+<p><img width="800" alt="entrant-02-search-and-qr" src="https://github.com/user-attachments/assets/2d9cf98a-76d6-46a2-9d20-2027de5c539d" /></p>
+<p><img width="800" alt="entrant-03-lottery-entry" src="https://github.com/user-attachments/assets/2310de75-8989-473c-bc13-3a62dd7b11eb" /></p>
+<p><img width="800" alt="entrant-04-results-and-booking" src="https://github.com/user-attachments/assets/26e68d94-8639-4bbd-85a8-1842f1b4c50e" /></p>
+<p><img width="800" alt="entrant-05-reservations" src="https://github.com/user-attachments/assets/4ebbdb6e-b24b-49b1-bc48-cd6d823ae84c" /></p>
+<p><img width="800" alt="entrant-06-rate-stay" src="https://github.com/user-attachments/assets/dc890598-d709-43d4-a44c-f955e79f3838" /></p>
+<p><img width="800" alt="entrant-07-profile-and-privacy" src="https://github.com/user-attachments/assets/0863d059-db0c-45f1-8d38-8e13f90e1d45" /></p>
 
