@@ -1,15 +1,23 @@
-
 # Meeting 1: October 10, 2026
 
 **Duration:** Approximately 20 minutes
 
+## Attendance
+
+- [x] Filip Kosmajac
+- [x] Laviza Nofal
+- [x] Yifan Zhou
+- [x] Ayesha Junaid
+- [x] Khoi Nguyen Xuan
+- [x] Nguyen Hoang Long Dinh
+
 ## Work Distribution
 
-| Members | Assigned Deliverable |
+| Team Members | Assigned Deliverable |
 |---|---|
-| Filip / Yifan | Product Backlog |
-| Laviza / Long | User Interface Mockups and Storyboard Sequences |
-| Khoi / Ayesha | Object-Oriented Analysis (CRC Cards) |
+| Filip Kosmajac / Yifan Zhou | Product Backlog |
+| Laviza Nofal / Nguyen Hoang Long Dinh | User Interface Mockups and Storyboard Sequences |
+| Khoi Nguyen Xuan / Ayesha Junaid | Object Oriented Analysis (CRC Cards) |
 
 ## Discussion and Takeaways
 
