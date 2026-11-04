@@ -15,6 +15,8 @@
 ### Meetings
 
 - [Meeting 1: October 10, 2026](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Meeting-1%3A-October-10%2C-2026)
+- [[Meeting 2: October 21, 2026]]
+- [[Meeting 3: October 26, 2026]]
 
 ### Project Part 2 Deliverables
 
