@@ -2,7 +2,7 @@
 
 **Project:** Camply  
 **Checkpoint:** Part 3 — November 6, 2026  
-**Scope:** 27 of 60 user stories (15 entrant, 12 owner)
+**Scope:** 28 of 60 user stories (15 entrant, 13 owner)
 
 ## 1. Overview
 
@@ -24,7 +24,7 @@ The following table outlines the planned functionality, responsible user stories
 | Phase | Functionality | User Stories | Assigned To |
 |---|---|---|---|
 | **1. Foundation** | **User Setup:** New users complete profile setup and are automatically recognized when reopening Camply. | `01.09.01`&nbsp;—&nbsp;Device&nbsp;identification | `fkosmajac` |
-| **2A. Campsite Registration** | **Owner:** Register campsites, provide details and rules, and view registered campsites. | `02.03.01`&nbsp;—&nbsp;Owner&nbsp;campsite&nbsp;list<br>`02.01.02`&nbsp;—&nbsp;Campsite&nbsp;details&nbsp;and&nbsp;rules<br>`02.01.01`&nbsp;—&nbsp;Register&nbsp;campsite<br>`02.01.04`&nbsp;—&nbsp;View&nbsp;campsite&nbsp;details | `no-viza`<br>`no-viza`<br>`no-viza`<br>`no-viza` |
+| **2A. Campsite Registration** | **Owner:** Register campsites, provide details and rules, view registered campsites, and update campsite information. | `02.03.01`&nbsp;—&nbsp;Owner&nbsp;campsite&nbsp;list<br>`02.01.02`&nbsp;—&nbsp;Campsite&nbsp;details&nbsp;and&nbsp;rules<br>`02.01.01`&nbsp;—&nbsp;Register&nbsp;campsite<br>`02.01.03`&nbsp;—&nbsp;Update&nbsp;campsite&nbsp;details<br>`02.01.04`&nbsp;—&nbsp;View&nbsp;campsite&nbsp;details | `no-viza`<br>`no-viza`<br>`no-viza`<br>`no-viza`<br>`no-viza` |
 | **2B. Campsite Discovery** | **Entrant:** Search, filter, and view campsites. | `01.01.01`&nbsp;—&nbsp;Search&nbsp;campsites<br>`01.01.02`&nbsp;—&nbsp;Filter&nbsp;campsites<br>`01.01.03`&nbsp;—&nbsp;Filtered&nbsp;results<br>`01.01.04`&nbsp;—&nbsp;Campsite&nbsp;summaries<br>`01.01.05`&nbsp;—&nbsp;Campsite&nbsp;details | <code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code> |
 | **3. Lottery Creation** | **Owner:** Create a single campsite lottery with registration dates, booking dates, available stay dates, and winner count. | `02.04.01`&nbsp;—&nbsp;Create&nbsp;lottery<br>`02.04.03`&nbsp;—&nbsp;Registration&nbsp;period<br>`02.04.04`&nbsp;—&nbsp;Booking&nbsp;period<br>`02.04.05`&nbsp;—&nbsp;Winner&nbsp;count | `WhiteOnion157`<br>`WhiteOnion157`<br>`WhiteOnion157`<br>`WhiteOnion157` |
 | **4. Lottery Participation** | **Entrant:** Join or leave an active lottery waitlist. | `01.02.01`&nbsp;—&nbsp;Join&nbsp;waitlist<br>`01.01.06`&nbsp;—&nbsp;Join&nbsp;from&nbsp;campsite&nbsp;details<br>`01.02.02`&nbsp;—&nbsp;Leave&nbsp;waitlist | <code>nguyenh2&#8288;-&#8288;debug</code><br><code>nguyenh2&#8288;-&#8288;debug</code><br><code>nguyenh2&#8288;-&#8288;debug</code> |
@@ -71,7 +71,6 @@ The following functionality will be implemented during Part 4:
 
 - Multiple campsite lotteries
 - Lottery editing and optional waitlist capacity
-- Campsite editing
 - Past reservation views
 - Owner waitlist and booked date viewing
 - Owner broadcasting and direct messaging
@@ -104,4 +103,4 @@ This implementation plan focuses on Camply's main functionality while establishi
 
 By implementing the complete single campsite lottery and reservation process first, future features can reuse the existing data models, screens, and reservation logic.
 
-The selected 27 stories provide a coherent halfway prototype while leaving the remaining 33 stories for Part 4.
+The selected 28 stories provide a coherent halfway prototype while leaving the remaining 32 stories for Part 4.
