@@ -34,7 +34,7 @@ The following table summarizes the current user story assignments for the halfwa
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 5 |
 | **Total** | | **28** |
 
-**Remaining Work:** Filip will assign 2 additional user stories to himself for the halfway checkpoint.
+**Remaining Work:** Filip will assign 2 additional stories to himself for the halfway checkpoint.
 
 | Phase | Functionality | User Stories | Assigned To |
 |---|---|---|---|
