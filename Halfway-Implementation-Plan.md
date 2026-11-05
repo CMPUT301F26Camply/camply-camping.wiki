@@ -26,15 +26,15 @@ The following table summarizes the current user story assignments for the halfwa
 
 | Team Member | GitHub Username | Assigned Stories |
 |---|---|---|
-| Filip Kosmajac | `fkosmajac` | 4 |
+| Filip Kosmajac | `fkosmajac` | 3 |
 | Laviza Nofal | `no-viza` | 5 |
 | Yifan Zhou | `WhiteOnion157` | 5 |
 | Ayesha Junaid | `junaidayesha92-code` | 5 |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 4 |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 5 |
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 5 |
 | **Total** | | **28** |
 
-**Remaining Work:** The team plans to select and assign 2 additional user stories for the halfway checkpoint.
+**Remaining Work:** Filip will assign 2 additional user stories to himself for the halfway checkpoint.
 
 | Phase | Functionality | User Stories | Assigned To |
 |---|---|---|---|
@@ -46,8 +46,7 @@ The following table summarizes the current user story assignments for the halfwa
 | **5A. Lottery Drawing** | **System:** Automatically select winners when registration ends and save results. | `02.05.01`&nbsp;—&nbsp;Automatic&nbsp;winner&nbsp;selection | `WhiteOnion157` |
 | **5B. Notifications** | **Entrant/Owner:** Display lottery results and notification history through the shared notification screen. | `02.10.02`&nbsp;—&nbsp;Shared&nbsp;notification&nbsp;screen<br>`01.03.01`&nbsp;—&nbsp;Winning&nbsp;notifications<br>`01.03.02`&nbsp;—&nbsp;Losing&nbsp;notifications | <code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>nguyenh2&#8288;-&#8288;debug</code><br><code>nguyenh2&#8288;-&#8288;debug</code> |
 | **6. Reservation Booking** | **Entrant:** Winners view available dates, acknowledge campsite rules, and confirm or decline their opportunity. | `01.04.01`&nbsp;—&nbsp;Lottery&nbsp;management&nbsp;and&nbsp;booking<br>`02.11.01`&nbsp;—&nbsp;Rules&nbsp;acknowledgement<br>`01.04.03`&nbsp;—&nbsp;Decline&nbsp;opportunity | <code>fkosmajac</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code> |
-| **7. Reservation Management** | **Entrant/Owner:** Entrants receive confirmation, and both roles can view active reservations. | `01.05.01`&nbsp;—&nbsp;Reservation&nbsp;confirmation<br>`01.06.01`&nbsp;—&nbsp;Entrant&nbsp;active&nbsp;reservations<br>`02.07.01`&nbsp;—&nbsp;Owner&nbsp;active&nbsp;reservations | `fkosmajac`<br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br>`fkosmajac` |
-
+| **7. Reservation Management** | **Entrant/Owner:** Entrants receive confirmation, and both roles can view active reservations. | `01.05.01`&nbsp;—&nbsp;Reservation&nbsp;confirmation<br>`01.06.01`&nbsp;—&nbsp;Entrant&nbsp;active&nbsp;reservations<br>`02.07.01`&nbsp;—&nbsp;Owner&nbsp;active&nbsp;reservations | <code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br>`fkosmajac` |
 
 ## 3. Firestore Persistence
 
