@@ -2,7 +2,7 @@
 
 **Project:** Camply  
 **Checkpoint:** Part 3 — November 6, 2026  
-**Scope:** 28 of 60 user stories (15 entrant, 13 owner)
+**Scope:** 30 of 60 user stories (17 entrant, 13 owner)
 
 ## 1. Overview
 
@@ -26,19 +26,18 @@ The following table summarizes the current user story assignments for the halfwa
 
 | Team Member | GitHub Username | Assigned Stories |
 |---|---|---|
-| Filip Kosmajac | `fkosmajac` | 3 |
+| Filip Kosmajac | `fkosmajac` | 5 |
 | Laviza Nofal | `no-viza` | 5 |
 | Yifan Zhou | `WhiteOnion157` | 5 |
 | Ayesha Junaid | `junaidayesha92-code` | 5 |
 | Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 5 |
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 5 |
-| **Total** | | **28** |
-
-**Remaining Work:** Filip will assign 2 additional stories to himself for the halfway checkpoint.
+| **Total** | | **30** |
 
 | Phase | Functionality | User Stories | Assigned To |
 |---|---|---|---|
 | **1. Foundation** | **User Setup:** New users complete profile setup and are automatically recognized when reopening Camply. | [`01.09.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/56)&nbsp;—&nbsp;Device&nbsp;identification | `fkosmajac` |
+| **1B. Profile Management** | **Entrant:** Update personal profile information and save changes to Firestore. | [`01.07.03`](https://github.com/CMPUT301F26Camply/camply-camping/issues/54)&nbsp;—&nbsp;Update&nbsp;personal&nbsp;information | `fkosmajac` |
 | **2A. Campsite Registration** | **Owner:** Register campsites, provide details and rules, view registered campsites, and update campsite information. | [`02.03.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/16)&nbsp;—&nbsp;Owner&nbsp;campsite&nbsp;list<br>[`02.01.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/12)&nbsp;—&nbsp;Campsite&nbsp;details&nbsp;and&nbsp;rules<br>[`02.01.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/11)&nbsp;—&nbsp;Register&nbsp;campsite<br>[`02.01.03`](https://github.com/CMPUT301F26Camply/camply-camping/issues/13)&nbsp;—&nbsp;Update&nbsp;campsite&nbsp;details<br>[`02.01.04`](https://github.com/CMPUT301F26Camply/camply-camping/issues/14)&nbsp;—&nbsp;View&nbsp;campsite&nbsp;details | `no-viza`<br>`no-viza`<br>`no-viza`<br>`no-viza`<br>`no-viza` |
 | **2B. Campsite Discovery** | **Entrant:** Search, filter, and view campsites. | [`01.01.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/35)&nbsp;—&nbsp;Search&nbsp;campsites<br>[`01.01.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/36)&nbsp;—&nbsp;Filter&nbsp;campsites<br>[`01.01.03`](https://github.com/CMPUT301F26Camply/camply-camping/issues/37)&nbsp;—&nbsp;Filtered&nbsp;results<br>[`01.01.04`](https://github.com/CMPUT301F26Camply/camply-camping/issues/38)&nbsp;—&nbsp;Campsite&nbsp;summaries<br>[`01.01.05`](https://github.com/CMPUT301F26Camply/camply-camping/issues/39)&nbsp;—&nbsp;Campsite&nbsp;details | <code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code><br><code>junaidayesha92&#8288;-&#8288;code</code> |
 | **3. Lottery Creation** | **Owner:** Create a single campsite lottery with registration dates, booking dates, available stay dates, and winner count. | [`02.04.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/17)&nbsp;—&nbsp;Create&nbsp;lottery<br>[`02.04.03`](https://github.com/CMPUT301F26Camply/camply-camping/issues/19)&nbsp;—&nbsp;Registration&nbsp;period<br>[`02.04.04`](https://github.com/CMPUT301F26Camply/camply-camping/issues/20)&nbsp;—&nbsp;Booking&nbsp;period<br>[`02.04.05`](https://github.com/CMPUT301F26Camply/camply-camping/issues/21)&nbsp;—&nbsp;Winner&nbsp;count | `WhiteOnion157`<br>`WhiteOnion157`<br>`WhiteOnion157`<br>`WhiteOnion157` |
@@ -46,7 +45,7 @@ The following table summarizes the current user story assignments for the halfwa
 | **5A. Lottery Drawing** | **System:** Automatically select winners when registration ends and save results. | [`02.05.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/24)&nbsp;—&nbsp;Automatic&nbsp;winner&nbsp;selection | `WhiteOnion157` |
 | **5B. Notifications** | **Entrant/Owner:** Display lottery results and notification history through the shared notification screen. | [`02.10.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/32)&nbsp;—&nbsp;Shared&nbsp;notification&nbsp;screen<br>[`01.03.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/43)&nbsp;—&nbsp;Winning&nbsp;notifications<br>[`01.03.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/44)&nbsp;—&nbsp;Losing&nbsp;notifications | <code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>nguyenh2&#8288;-&#8288;debug</code><br><code>nguyenh2&#8288;-&#8288;debug</code> |
 | **6. Reservation Booking** | **Entrant:** Winners view available dates, acknowledge campsite rules, and confirm or decline their opportunity. | [`01.04.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/45)&nbsp;—&nbsp;Lottery&nbsp;management&nbsp;and&nbsp;booking<br>[`02.11.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/33)&nbsp;—&nbsp;Rules&nbsp;acknowledgement<br>[`01.04.03`](https://github.com/CMPUT301F26Camply/camply-camping/issues/47)&nbsp;—&nbsp;Decline&nbsp;opportunity | <code>fkosmajac</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code> |
-| **7. Reservation Management** | **Entrant/Owner:** Entrants receive confirmation, and both roles can view active reservations. | [`01.05.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/48)&nbsp;—&nbsp;Reservation&nbsp;confirmation<br>[`01.06.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/50)&nbsp;—&nbsp;Entrant&nbsp;active&nbsp;reservations<br>[`02.07.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/26)&nbsp;—&nbsp;Owner&nbsp;active&nbsp;reservations | <code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br>`fkosmajac` |
+| **7. Reservation Management** | **Entrant/Owner:** Entrants receive confirmation, view active and past reservations, and filter by reservation status. Owners can view active reservations. | [`01.05.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/48)&nbsp;—&nbsp;Reservation&nbsp;confirmation<br>[`01.06.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/50)&nbsp;—&nbsp;Entrant&nbsp;active&nbsp;reservations<br>[`01.06.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/51)&nbsp;—&nbsp;Entrant&nbsp;past&nbsp;reservations<br>[`02.07.01`](https://github.com/CMPUT301F26Camply/camply-camping/issues/26)&nbsp;—&nbsp;Owner&nbsp;active&nbsp;reservations | <code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br><code>Khoi&#8288;-&#8288;Nguyen&#8288;-&#8288;Xuan</code><br>`fkosmajac`<br>`fkosmajac` |
 
 ## 3. Firestore Persistence
 
@@ -72,7 +71,7 @@ The following user stories establish the main management screens.
 | Story | Responsibility |
 |---|---|
 | `01.04.01` | Entrant lottery management and single campsite booking. |
-| `01.06.01` | Entrant reservation management. |
+| `01.06.01`, `01.06.02` | Entrant reservation management with Active, Past, Cancelled, and Rejected filters. |
 | `02.07.01` | Owner reservation management with Active, Past, Cancelled, and Rejected categories. |
 | `02.10.02` | Shared notification screen for entrants, owners, and admins. |
 
@@ -86,13 +85,13 @@ The following functionality will be implemented during Part 4:
 
 - Multiple campsite lotteries
 - Lottery editing and optional waitlist capacity
-- Past reservation views
+- Owner past, cancelled, and rejected reservation views
 - Owner waitlist and booked date viewing
 - Owner broadcasting and direct messaging
 - QR code generation and scanning
 - Campsite ratings
 - Reservation cancellation and rejection
-- Additional profile management
+- Remaining profile management functionality, including profile deletion
 - Admin functionality
 
 These features will extend the models, screens, and functionality established during Part 3.
@@ -109,6 +108,8 @@ By the Part 3 checkpoint, Camply should demonstrate the following complete proce
 6. Entrants receive their winning or losing notifications.
 7. A winner views available dates, acknowledges campsite rules, and confirms a reservation or declines their opportunity.
 8. The confirmed reservation is saved and displayed to both the entrant and owner.
+9. Entrants can view their complete reservation history and filter reservations by status.
+10. Entrants can update their personal profile information and save their changes.
 
 The completed prototype should demonstrate a working end to end reservation process with Firestore persistence.
 
@@ -118,4 +119,4 @@ This implementation plan focuses on Camply's main functionality while establishi
 
 By implementing the complete single campsite lottery and reservation process first, future features can reuse the existing data models, screens, and reservation logic.
 
-The selected 28 stories provide a coherent halfway prototype while leaving the remaining 32 stories for Part 4.
+The selected 30 stories provide a coherent halfway prototype while leaving the remaining 30 stories for Part 4.
