@@ -31,11 +31,14 @@ To track the current progress and status of each user story, visit our [GitHub P
 | [US&nbsp;01.07.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/53) | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. |
 | [US&nbsp;01.07.03](https://github.com/CMPUT301F26Camply/camply-camping/issues/54) | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. |
 | [US&nbsp;01.08.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/55) | As an entrant, I want to delete my profile. |
+| [US&nbsp;01.08.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/96) | As an entrant, I want to add, update, or remove my profile image. |
 | [US&nbsp;01.09.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/56) | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. |
 | [US&nbsp;01.10.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/57) | As an entrant, I want to opt out of receiving notifications. |
 | [US&nbsp;01.11.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/58) | As an entrant, I want to see the app policy and guidelines. |
 | [US&nbsp;01.12.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/59) | As an entrant, I want to view campsite details by scanning the promotional QR code. |
 | [US&nbsp;01.13.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/60) | As an entrant, I want to give a rating for a campsite. |
+| [US&nbsp;01.13.02](https://github.com/CMPUT301F26Camply/camply-camping/issues/97) | As an entrant, I want to post a review for a campsite. |
+| [US&nbsp;01.14.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/98) | As an entrant, I want to message the campsite owner for a reservation that I have. |
 
 [View all US 01 stories in GitHub Issues](https://github.com/CMPUT301F26Camply/camply-camping/issues?q=is%3Aissue+in%3Atitle+%22US+01%22)
 
@@ -56,6 +59,7 @@ To track the current progress and status of each user story, visit our [GitHub P
 | [US&nbsp;02.04.05](https://github.com/CMPUT301F26Camply/camply-camping/issues/21) | As a campsite owner, I want to set the number of lottery winners. |
 | [US&nbsp;02.04.06](https://github.com/CMPUT301F26Camply/camply-camping/issues/22) | As a campsite owner, I want to update my campsite lottery listing. |
 | [US&nbsp;02.04.07](https://github.com/CMPUT301F26Camply/camply-camping/issues/23) | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. |
+| [US&nbsp;02.04.08](https://github.com/CMPUT301F26Camply/camply-camping/issues/99) | As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. |
 | [US&nbsp;02.05.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/24) | As a campsite owner, I want the system to automatically draw winners after the registration period ends. |
 | [US&nbsp;02.06.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/25) | As a campsite owner, I want to view the currently booked dates for my campsite. |
 | [US&nbsp;02.07.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/26) | As a campsite owner, I want to view a list of active reservations. |
@@ -82,6 +86,8 @@ To track the current progress and status of each user story, visit our [GitHub P
 | [US&nbsp;03.06.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/5) | As an admin, I want to browse uploaded images so I can remove them if necessary. |
 | [US&nbsp;03.07.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/4) | As an admin, I want to remove campsite owners that violate app policy. |
 | [US&nbsp;03.08.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/3) | As an admin, I want to review logs of all notifications. |
+| [US&nbsp;03.09.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/100) | As an admin, I want to remove campsite ratings that violate app policy. |
+| [US&nbsp;03.10.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/101) | As an admin, I want to remove campsite reviews that violate app policy. |
 | [US&nbsp;03.11.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/2) | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. |
 | [US&nbsp;03.12.01](https://github.com/CMPUT301F26Camply/camply-camping/issues/1) | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. |
 
