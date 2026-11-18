@@ -26,11 +26,17 @@
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
 - [CRC Cards](https://github.com/CMPUT301F26Camply/camply-camping/blob/main/Part-2-CRC-Cards-Final.md)
 
-# Project Part 3
+### Project Part 3 Deliverables
 
-
-- [[UML Class Diagram]]
+- [UML Class Diagram](https://github.com/CMPUT301F26Camply/camply-camping/wiki/UML-Class-Diagram)
 - [Product Backlog](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Product-Backlog)
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
+
+### Project Part 4 Deliverables
+- [[Part 4: Implementation Plan]]
+- [UML Class Diagram](https://github.com/CMPUT301F26Camply/camply-camping/wiki/UML-Class-Diagram)
+- [Product Backlog](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Product-Backlog)
+- [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
+
 
 
