@@ -36,7 +36,7 @@ This task supports multiple notification stories but is not a separate open user
 
 | Work | Functionality | Depends On | Assigned To |
 |---|---|---|---|
-| **S1. Device Notification Foundation** | Implement one shared mechanism for sending Android device notifications. Keep the existing notifications screen and saved notification records. | [`02.10.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/32)&nbsp;—&nbsp;Part&nbsp;3 | TBD |
+| **S1. Device Notification Foundation** | Implement one shared mechanism for sending Android device notifications. Keep the existing notifications screen and saved notification records. | [`02.10.02`](https://github.com/CMPUT301F26Camply/camply-camping/issues/32)&nbsp;—&nbsp;Part&nbsp;3 | `no-viza`|
 
 ### Implementation Flow
 
