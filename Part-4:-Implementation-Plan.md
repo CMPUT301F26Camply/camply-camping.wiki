@@ -20,13 +20,13 @@ The following table summarizes the current assignments for the final checkpoint,
 
 | Team Member | GitHub Username | Assigned Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | TBD | TBD | 0|
+| Filip Kosmajac | `fkosmajac` | 1 | TBD | 0|
 | Laviza Nofal | `no-viza` | 1 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | TBD | TBD | 0|
 | Ayesha Junaid | `junaidayesha92-code` | TBD | TBD | 0|
 | Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | TBD | TBD | 0|
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | TBD | TBD | 0|
-| **Total** | | **1/36** | **0/4** | **1/1** |
+| **Total** | | **2/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 open stories. Some may require verification rather than additional code changes.
 
@@ -70,7 +70,7 @@ The following table outlines the planned implementation order, functionality, an
       <td><strong>Entrant:</strong> Add, update, and remove profile images through the existing profile screen.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/96"><code>01.08.02</code></a>&nbsp;—&nbsp;Profile&nbsp;images</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/54"><code>01.07.03</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>1C. Campsite Ratings and Reviews</strong></td>
