@@ -18,15 +18,15 @@ The following table outlines the planned functionality, responsible user stories
 
 The following table summarizes the current assignments for the final checkpoint, including integration work on existing stories.
 
-| Team Member | GitHub Username | Open Stories | Existing Story Updates | Shared Tasks |
+| Team Member | GitHub Username | Assigned Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | TBD | TBD | TBD |
-| Laviza Nofal | `no-viza` | US 02.04.02| TBD | TBD |
-| Yifan Zhou | `WhiteOnion157` | TBD | TBD | TBD |
-| Ayesha Junaid | `junaidayesha92-code` | TBD | TBD | TBD |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | TBD | TBD | TBD |
-| Nguyen Hoang Long Dinh | `nguyenh2-debug` | TBD | TBD | TBD |
-| **Total** | | **36** | **4** | **1** |
+| Filip Kosmajac | `fkosmajac` | TBD | TBD | 0|
+| Laviza Nofal | `no-viza` | 1 | TBD | 1 |
+| Yifan Zhou | `WhiteOnion157` | TBD | TBD | 0|
+| Ayesha Junaid | `junaidayesha92-code` | TBD | TBD | 0|
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | TBD | TBD | 0|
+| Nguyen Hoang Long Dinh | `nguyenh2-debug` | TBD | TBD | 0|
+| **Total** | | **1/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 open stories. Some may require verification rather than additional code changes.
 
@@ -132,7 +132,7 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="2"><strong>Owner/Entrant:</strong> Create lotteries containing multiple campsites and allow winners to select a campsite and available dates.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/18"><code>02.04.02</code></a>&nbsp;—&nbsp;Multiple&nbsp;campsite&nbsp;lottery</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/17"><code>02.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/46"><code>01.04.02</code></a>&nbsp;—&nbsp;Select&nbsp;campsite&nbsp;and&nbsp;dates</td>
