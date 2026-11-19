@@ -14,10 +14,10 @@
 | Team Members | Assigned Responsibility | Details | Status |
 |---|---|---|---|
 | Filip Kosmajac | GitHub Automated Testing | Set up GitHub Actions to automatically run tests on pushes and pull requests, following Lab 8. | Completed |
-| Filip Kosmajac | Integration and Testing | Review merged implementations, verify the application builds and runs, and address integration bugs before the halfway checkpoint due date. | Pending |
+| Filip Kosmajac | Integration and Testing | Review merged implementations, verify the application builds and runs, and address integration bugs before the halfway checkpoint due date. | Completed |
 | Yifan Zhou | Shared UML Diagram Document | Created a shared draw.io document for team members to collaborate on UML diagrams. | Completed |
-| All Team Members | Implementation Completion | Aim to push completed implementations by Thursday evening, November 5, to allow time for integration and testing. | In Progress |
-| All Team Members | User Role Clarification | Ask on the course forum whether campsite owners can also be entrants and whether role switching is restricted to administrators. | Pending |
+| All Team Members | Implementation Completion | Aim to push completed implementations by Thursday evening, November 5, to allow time for integration and testing. | Completed |
+| All Team Members | User Role Clarification | Ask on the course forum whether campsite owners can also be entrants and whether role switching is restricted to administrators. | Completed |
 
 
 ## Discussion and Takeaways
