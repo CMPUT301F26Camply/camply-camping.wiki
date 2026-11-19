@@ -18,6 +18,7 @@
 - [Meeting 2: October 21, 2026](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Meeting-2:-October-21,-2026)
 - [Meeting 3: October 26, 2026](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Meeting-3%3A-October-26%2C-2026)
 - [Meeting 4: November 4, 2026](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Meeting-4:-November-4,-2026)
+- [[Meeting 5: November 18, 2026]]
 
 ### Project Part 2 Deliverables
 
@@ -33,7 +34,7 @@
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
 
 ### Project Part 4 Deliverables
-- [[Part 4: Implementation Plan]]
+- [Part 4: Implementation Plan](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Part-4%3A-Implementation-Plan)
 - [UML Class Diagram](https://github.com/CMPUT301F26Camply/camply-camping/wiki/UML-Class-Diagram)
 - [Product Backlog](https://github.com/CMPUT301F26Camply/camply-camping/wiki/Product-Backlog)
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26Camply/camply-camping/wiki/User-Interface-Mockups)
