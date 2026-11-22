@@ -1,7 +1,6 @@
 ## Story Board Screen Descriptions
 
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/d2845768-9186-4d51-8347-6d50c9848e65" />
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/52e91c71-ee1e-4f90-9fa3-546cdb614a67" />
+<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/7f4a48eb-1bad-4e47-8146-be1461304467" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/f7fc2df1-bb9f-4692-8ebd-bd64b9bd6cde" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/15ccd844-fc52-4d2a-9119-24899dc9e4ac" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/74b99235-4acd-49c9-a742-8e702aee55cf" />
