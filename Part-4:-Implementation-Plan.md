@@ -101,7 +101,7 @@ The following table outlines the planned implementation order, functionality, an
       <td><strong>Owner:</strong> View booked and available dates for registered campsites.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/25"><code>02.06.01</code></a>&nbsp;—&nbsp;Booked&nbsp;dates</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/14"><code>02.01.04</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/45"><code>01.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>2A. Lottery Management</strong></td>
