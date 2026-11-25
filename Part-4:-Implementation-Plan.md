@@ -18,15 +18,15 @@ The following table outlines the planned functionality, responsible user stories
 
 The following table summarizes the current assignments for the final checkpoint, including integration work on existing stories.
 
-| Team Member | GitHub Username | Assigned Stories | Existing Story Updates | Shared Tasks |
-|---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | 3 | TBD | 0|
-| Laviza Nofal | `no-viza` | 2 | TBD | 1 |
-| Yifan Zhou | `WhiteOnion157` | TBD | TBD | 0|
-| Ayesha Junaid | `junaidayesha92-code` | TBD | TBD | 0|
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | TBD | TBD | 0|
-| Nguyen Hoang Long Dinh | `nguyenh2-debug` | TBD | TBD | 0|
-| **Total** | | **5/36** | **0/4** | **1/1** |
+| Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
+|---|---|---|---|---|---|
+| Filip Kosmajac | `fkosmajac` | 3 | 1 | TBD | 0 |
+| Laviza Nofal | `no-viza` | 4 | 0 | TBD | 1 |
+| Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
+| Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 0 | 0 | TBD | 0 |
+| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 1 | TBD | 0 |
+| **Total** | | **20/36** | **2/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 open stories. Some may require verification rather than additional code changes.
 
@@ -58,12 +58,12 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="2"><strong>Entrant:</strong> Manage device notification preferences and view app policies.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Notification&nbsp;preferences</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/32"><code>02.10.02</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span></td>
-      <td>TBD</td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/58"><code>01.11.01</code></a>&nbsp;—&nbsp;App&nbsp;policies</td>
       <td>None</td>
-      <td>TBD</td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td><strong>1B. Profile Images</strong></td>
@@ -77,19 +77,19 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="2"><strong>Entrant:</strong> Submit campsite ratings and written reviews, including author information.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/60"><code>01.13.01</code></a>&nbsp;—&nbsp;Campsite&nbsp;ratings</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/39"><code>01.01.05</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/97"><code>01.13.02</code></a>&nbsp;—&nbsp;Campsite&nbsp;reviews</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/39"><code>01.01.05</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>1D. Promotional QR Codes</strong></td>
       <td rowspan="2"><strong>Owner/Entrant:</strong> Generate campsite QR codes, then scan them to open the corresponding campsite details.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/15"><code>02.02.01</code></a>&nbsp;—&nbsp;QR&nbsp;generation</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/11"><code>02.01.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/14"><code>02.01.04</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/39"><code>01.01.05</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/59"><code>01.12.01</code></a>&nbsp;—&nbsp;QR&nbsp;scanning</td>
@@ -108,7 +108,7 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="2"><strong>Owner:</strong> Establish lottery management and editing, including optional waitlist capacity.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/22"><code>02.04.06</code></a>&nbsp;—&nbsp;Lottery&nbsp;management</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/17"><code>02.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/14"><code>02.01.04</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/23"><code>02.04.07</code></a>&nbsp;—&nbsp;Waitlist&nbsp;capacity</td>
@@ -168,46 +168,46 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="3"><strong>Owner:</strong> View past and cancelled reservations and reject active reservations.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/27"><code>02.07.02</code></a>&nbsp;—&nbsp;Past&nbsp;reservations</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/26"><code>02.07.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/28"><code>02.07.03</code></a>&nbsp;—&nbsp;Cancelled&nbsp;reservations</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/26"><code>02.07.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/52"><code>01.07.01</code></a>&nbsp;—&nbsp;Phase&nbsp;3A</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/29"><code>02.08.01</code></a>&nbsp;—&nbsp;Reject&nbsp;reservations</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/26"><code>02.07.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>3C. Direct Messaging</strong></td>
       <td rowspan="2"><strong>Owner/Entrant:</strong> Implement shared reservation conversations for campsite owners and entrants.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/34"><code>02.12.01</code></a>&nbsp;—&nbsp;Owner&nbsp;messaging</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/26"><code>02.07.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/98"><code>01.14.01</code></a>&nbsp;—&nbsp;Entrant&nbsp;messaging</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/50"><code>01.06.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/34"><code>02.12.01</code></a>&nbsp;—&nbsp;Phase&nbsp;3C</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td rowspan="4"><strong>4A. Admin Access and Browsing</strong></td>
       <td rowspan="4"><strong>Admin:</strong> Support multiple roles and browse profiles, campsites, and uploaded images.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/2"><code>03.11.01</code></a>&nbsp;—&nbsp;Admin&nbsp;roles</td>
       <td><span>Existing&nbsp;profile&nbsp;system&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/6"><code>03.05.01</code></a>&nbsp;—&nbsp;Browse&nbsp;profiles</td>
       <td><span>Existing&nbsp;user&nbsp;data&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/2"><code>03.11.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/10"><code>03.04.01</code></a>&nbsp;—&nbsp;Browse&nbsp;campsites</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/16"><code>02.03.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/14"><code>02.01.04</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/5"><code>03.06.01</code></a>&nbsp;—&nbsp;Browse&nbsp;images</td>
@@ -246,7 +246,7 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/1"><code>03.12.01</code></a>&nbsp;—&nbsp;Message&nbsp;logs</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/34"><code>02.12.01</code></a>&nbsp;—&nbsp;Phase&nbsp;3C</span></td>
-      <td>TBD</td>
+      <td><code>nguyenh2-debug</code></td>
     </tr>
     <tr>
       <td rowspan="3"><strong>5. Profile and Owner Removal</strong></td>
