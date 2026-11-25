@@ -20,13 +20,13 @@ The following table summarizes the current assignments for the final checkpoint,
 
 | Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | 3 | 1 | TBD | 0 |
+| Filip Kosmajac | `fkosmajac` | 4 | 1 | TBD | 0 |
 | Laviza Nofal | `no-viza` | 4 | 0 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
 | Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 0 | 0 | TBD | 0 |
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 1 | TBD | 0 |
-| **Total** | | **20/36** | **2/36** | **0/4** | **1/1** |
+| **Total** | | **21/36** | **2/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 open stories. Some may require verification rather than additional code changes.
 
@@ -151,7 +151,7 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="3"><strong>Entrant:</strong> Receive reservation confirmations, cancel reservations, and receive cancellation confirmations through notifications.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/49"><code>01.05.02</code></a>&nbsp;—&nbsp;Reservation&nbsp;confirmation</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/48"><code>01.05.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/32"><code>02.10.02</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span><br><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/52"><code>01.07.01</code></a>&nbsp;—&nbsp;Cancel&nbsp;reservation</td>
