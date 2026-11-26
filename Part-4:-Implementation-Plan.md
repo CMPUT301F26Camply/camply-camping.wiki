@@ -2,7 +2,7 @@
 
 **Project:** Camply  
 **Checkpoint:** Part 4 — November 30, 2026, 5:00 PM  
-**Scope:** 36 remaining user stories out of 66 total (30 completed during Part 3), 4 existing story integration updates, and 1 shared implementation task.
+**Scope:** 36 user stories out of 66 total (30 completed during Part 3), 4 existing story integration updates, and 1 shared implementation task.
 
 ## 1. Overview
 
@@ -20,15 +20,15 @@ The following table summarizes the current assignments for the final checkpoint,
 
 | Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | 5 | 4 | TBD | 0 |
-| Laviza Nofal | `no-viza` | 4 | 0 | TBD | 1 |
+| Filip Kosmajac | `fkosmajac` | 6 | 4 | TBD | 0 |
+| Laviza Nofal | `no-viza` | 4 | 2 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 0 | 0 | TBD | 0 |
-| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 1 | TBD | 0 |
-| **Total** | | **22/36** | **5/36** | **0/4** | **1/1** |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 7 | 1 | TBD | 0 |
+| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 2 | TBD | 0 |
+| **Total** | | **30/36** | **9/36** | **0/4** | **1/1** |
 
-The four existing story updates are tracked separately from the 36 open stories. Some may require verification rather than additional code changes.
+The four existing story updates are tracked separately from the 36 Part 4 stories. Some may require verification rather than additional code changes.
 
 ### Shared Implementation Work
 
@@ -41,6 +41,7 @@ This task supports multiple notification stories but is not a separate open user
 ### Implementation Flow
 
 The following table outlines the planned implementation order, functionality, and dependencies for each user story. The **Depends On** column indicates where each prerequisite or integration requirement was completed or is scheduled to be completed.
+
 
 <table>
   <thead>
@@ -120,12 +121,12 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="2"><strong>Owner:</strong> View lottery waitlists and send notifications to participating entrants.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/30"><code>02.09.01</code></a>&nbsp;—&nbsp;View&nbsp;waitlist</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/41"><code>01.02.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/22"><code>02.04.06</code></a>&nbsp;—&nbsp;Phase&nbsp;2A</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/31"><code>02.10.01</code></a>&nbsp;—&nbsp;Owner&nbsp;notifications</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/22"><code>02.04.06</code></a>&nbsp;—&nbsp;Phase&nbsp;2A</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span><br><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>2C. Multiple Campsite Lotteries</strong></td>
@@ -137,7 +138,7 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/46"><code>01.04.02</code></a>&nbsp;—&nbsp;Select&nbsp;campsite&nbsp;and&nbsp;dates</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/45"><code>01.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/18"><code>02.04.02</code></a>&nbsp;—&nbsp;Phase&nbsp;2C</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td><strong>2D. Cross-Owner Lotteries</strong></td>
@@ -212,7 +213,7 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/5"><code>03.06.01</code></a>&nbsp;—&nbsp;Browse&nbsp;images</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/12"><code>02.01.02</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/96"><code>01.08.02</code></a>&nbsp;—&nbsp;Phase&nbsp;1B</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td rowspan="4"><strong>4B. Admin Content Moderation</strong></td>
@@ -224,24 +225,24 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/9"><code>03.03.01</code></a>&nbsp;—&nbsp;Remove&nbsp;images</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/5"><code>03.06.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/100"><code>03.09.01</code></a>&nbsp;—&nbsp;Remove&nbsp;ratings</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/10"><code>03.04.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/60"><code>01.13.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1C</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/101"><code>03.10.01</code></a>&nbsp;—&nbsp;Remove&nbsp;reviews</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/10"><code>03.04.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/97"><code>01.13.02</code></a>&nbsp;—&nbsp;Phase&nbsp;1C</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td rowspan="2"><strong>4C. Admin Logs</strong></td>
       <td rowspan="2"><strong>Admin:</strong> Review notification logs and owner to entrant message histories.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/3"><code>03.08.01</code></a>&nbsp;—&nbsp;Notification&nbsp;logs</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/32"><code>02.10.02</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/31"><code>02.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;2B</span></td>
-      <td>TBD</td>
+      <td><code>Khoi-Nguyen-Xuan</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/1"><code>03.12.01</code></a>&nbsp;—&nbsp;Message&nbsp;logs</td>
@@ -267,6 +268,7 @@ The following table outlines the planned implementation order, functionality, an
     </tr>
   </tbody>
 </table>
+
 
 ### Part 3 Integration Updates
 
