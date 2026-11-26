@@ -21,7 +21,7 @@ The following table summarizes the current assignments for the final checkpoint,
 | Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|---|
 | Filip Kosmajac | `fkosmajac` | 6 | 4 | TBD | 0 |
-| Laviza Nofal | `no-viza` | 4 | 2 | TBD | 1 |
+| Laviza Nofal | `no-viza` | 5 | 2 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
 | Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 1 | TBD | 0 |
