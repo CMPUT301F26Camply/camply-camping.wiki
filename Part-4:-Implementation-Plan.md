@@ -22,11 +22,11 @@ The following table summarizes the current assignments for the final checkpoint,
 |---|---|---|---|---|---|
 | Filip Kosmajac | `fkosmajac` | 6 | 4 | TBD | 0 |
 | Laviza Nofal | `no-viza` | 5 | 2 | TBD | 1 |
-| Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
+| Yifan Zhou | `WhiteOnion157` | 3 | 1 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
 | Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 1 | TBD | 0 |
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 2 | TBD | 0 |
-| **Total** | | **29/36** | **9/36** | **0/4** | **1/1** |
+| **Total** | | **30/36** | **10/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 Part 4 stories. Some may require verification rather than additional code changes.
 
