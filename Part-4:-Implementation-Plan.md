@@ -24,9 +24,9 @@ The following table summarizes the current assignments for the final checkpoint,
 | Laviza Nofal | `no-viza` | 4 | 2 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | 3 | 0 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 7 | 1 | TBD | 0 |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 1 | TBD | 0 |
 | Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 2 | TBD | 0 |
-| **Total** | | **30/36** | **9/36** | **0/4** | **1/1** |
+| **Total** | | **29/36** | **9/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 Part 4 stories. Some may require verification rather than additional code changes.
 
@@ -138,7 +138,7 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/46"><code>01.04.02</code></a>&nbsp;—&nbsp;Select&nbsp;campsite&nbsp;and&nbsp;dates</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/45"><code>01.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/18"><code>02.04.02</code></a>&nbsp;—&nbsp;Phase&nbsp;2C</span></td>
-      <td><code>Khoi-Nguyen-Xuan</code></td>
+      <td>TBD</td>
     </tr>
     <tr>
       <td><strong>2D. Cross-Owner Lotteries</strong></td>
