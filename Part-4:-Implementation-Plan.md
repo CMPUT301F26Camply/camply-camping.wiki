@@ -21,12 +21,12 @@ The following table summarizes the current assignments for the final checkpoint,
 | Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|---|
 | Filip Kosmajac | `fkosmajac` | 6 | 4 | TBD | 0 |
-| Laviza Nofal | `no-viza` | 5 | 2 | TBD | 1 |
+| Laviza Nofal | `no-viza` | 5 | 3 | TBD | 1 |
 | Yifan Zhou | `WhiteOnion157` | 3 | 1 | TBD | 0 |
 | Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 1 | TBD | 0 |
-| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 2 | TBD | 0 |
-| **Total** | | **30/36** | **10/36** | **0/4** | **1/1** |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 2 | TBD | 0 |
+| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 5 | TBD | 0 |
+| **Total** | | **30/36** | **15/36** | **0/4** | **1/1** |
 
 The four existing story updates are tracked separately from the 36 Part 4 stories. Some may require verification rather than additional code changes.
 
@@ -95,7 +95,7 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/59"><code>01.12.01</code></a>&nbsp;—&nbsp;QR&nbsp;scanning</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/39"><code>01.01.05</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/15"><code>02.02.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1D</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td><strong>1E. Booked Dates</strong></td>
