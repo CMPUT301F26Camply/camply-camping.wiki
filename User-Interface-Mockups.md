@@ -1,7 +1,7 @@
 ## Story Board Screen Descriptions
 
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/7f4a48eb-1bad-4e47-8146-be1461304467" />
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/15ccd844-fc52-4d2a-9119-24899dc9e4ac" />
+<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/35548d4c-e82b-47b0-b124-3d6931992809" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/dec38b7a-bc61-4ab3-9981-a83a7cf87160" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/4e15f57b-163f-4a21-85f3-70da95929633" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/91df25fb-3f03-4e77-98ef-b66e8d5bba28" />
@@ -15,8 +15,8 @@
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/2997ca48-e5cf-49ac-a555-8619d3198a37" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/bd3c2da9-6633-4422-8cc4-d2eae8985250" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/d406f419-16ec-4da2-a866-c6b500082107" />
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/b5673044-fde5-4e6a-99b1-8f0c4a12dd7a" />
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/5cbd8dc2-fa5e-49a7-9d6c-106eeb7e111a" />
+<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/2ef351c9-662e-42d5-808b-b31d3e439e68" />
+<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/d8c0f41d-e4b0-4023-b3f9-b8d316269b65" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/7b934aac-c9bb-4eea-9f11-ce9fbb848a36" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/20ab0b0e-ea08-4a96-bba0-51f7f97b8fef" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/24ca7c46-a6c4-4948-8566-4d421348526f" />
