@@ -23,7 +23,7 @@
 <img width="200" height="360" alt="Screenshot 2026-10-18 210426" src="https://github.com/user-attachments/assets/3f0c7dce-a637-432c-9d46-698cbb0b9c20" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/16b70371-ff11-432c-8d00-655d6beb2b87" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/0db0c375-2d8e-4d8e-bf4f-e5d3e9b9e42c" />
-<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/34ad7824-b24a-4ebd-a23a-796edda2c5c0" />
+<img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/3a82ca94-5eff-44d4-9f72-48733294eba5" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/3b3fae52-c9db-4827-9c95-16a1aac53976" />
 
 <p><img width="1000" alt="entrant-screen-descriptions-01" src="https://github.com/user-attachments/assets/ec5b32c6-e1b5-49c0-aa4b-7f4384b6ea0e" /></p>
