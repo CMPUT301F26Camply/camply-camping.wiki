@@ -26,7 +26,6 @@
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/3a82ca94-5eff-44d4-9f72-48733294eba5" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/06e5f18e-b83c-4e88-b688-942e31009337" />
 
-<p><img width="1000" alt="entrant-screen-descriptions-01" src="https://github.com/user-attachments/assets/ec5b32c6-e1b5-49c0-aa4b-7f4384b6ea0e" /></p>
 <p><img width="1000" alt="entrant-screen-descriptions-02" src="https://github.com/user-attachments/assets/f4086eca-5187-40fa-bd31-ec3287719e71" /></p>
 <p><img width="1000" alt="entrant-screen-descriptions-03" src="https://github.com/user-attachments/assets/84089a4f-a827-462a-b2a0-dee27643f18e" /></p>
 <p><img width="1000" alt="entrant-screen-descriptions-04" src="https://github.com/user-attachments/assets/3a89b9fc-ed60-450b-b132-b08136bb59b1" /></p>
