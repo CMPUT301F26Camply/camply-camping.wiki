@@ -13,22 +13,21 @@ Development will follow the recommended implementation order below. Dependencies
 ## 2. Planned Implementation Flow and Work Distribution
 
 The following table outlines the planned functionality, responsible user stories, and recommended implementation order.
-
 ### Current Workload Distribution
 
 The following table summarizes the current assignments for the final checkpoint, including integration work on existing stories.
 
 | Team Member | GitHub Username | Assigned Stories | Completed Stories | Existing Story Updates | Shared Tasks |
 |---|---|---|---|---|---|
-| Filip Kosmajac | `fkosmajac` | 6 | 4 | TBD | 0 |
-| Laviza Nofal | `no-viza` | 5 | 3 | TBD | 1 |
-| Yifan Zhou | `WhiteOnion157` | 3 | 1 | TBD | 0 |
-| Ayesha Junaid | `junaidayesha92-code` | 4 | 0 | TBD | 0 |
-| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 2 | TBD | 0 |
-| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 5 | TBD | 0 |
-| **Total** | | **30/36** | **15/36** | **0/4** | **1/1** |
+| Filip Kosmajac | `fkosmajac` | 6 | 6 | 4 | 0 |
+| Laviza Nofal | `no-viza` | 6 | 6 | 0 | 1 |
+| Yifan Zhou | `WhiteOnion157` | 6 | 6 | 0 | 0 |
+| Ayesha Junaid | `junaidayesha92-code` | 6 | 5 | 0 | 0 |
+| Khoi Nguyen Xuan | `Khoi-Nguyen-Xuan` | 6 | 6 | 0 | 0 |
+| Nguyen Hoang Long Dinh | `nguyenh2-debug` | 6 | 6 | 0 | 0 |
+| **Total** | | **36/36** | **35/36** | **4/4** | **1/1** |
 
-The four existing story updates are tracked separately from the 36 Part 4 stories. Some may require verification rather than additional code changes.
+The four existing story updates are tracked separately from the 36 Part 4 stories. All four integration updates and the shared implementation task have been completed and verified.
 
 ### Shared Implementation Work
 
@@ -41,7 +40,6 @@ This task supports multiple notification stories but is not a separate open user
 ### Implementation Flow
 
 The following table outlines the planned implementation order, functionality, and dependencies for each user story. The **Depends On** column indicates where each prerequisite or integration requirement was completed or is scheduled to be completed.
-
 
 <table>
   <thead>
@@ -138,14 +136,14 @@ The following table outlines the planned implementation order, functionality, an
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/46"><code>01.04.02</code></a>&nbsp;—&nbsp;Select&nbsp;campsite&nbsp;and&nbsp;dates</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/45"><code>01.04.01</code></a>&nbsp;—&nbsp;Part&nbsp;3</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/18"><code>02.04.02</code></a>&nbsp;—&nbsp;Phase&nbsp;2C</span></td>
-      <td>TBD</td>
+      <td><code>no-viza</code></td>
     </tr>
     <tr>
       <td><strong>2D. Cross-Owner Lotteries</strong></td>
       <td><strong>Owner:</strong> Allow multiple campsite owners to contribute campsites to the same lottery.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/99"><code>02.04.08</code></a>&nbsp;—&nbsp;Cross-owner&nbsp;lottery</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/18"><code>02.04.02</code></a>&nbsp;—&nbsp;Phase&nbsp;2C</span></td>
-      <td>TBD</td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td rowspan="3"><strong>3A. Reservation Confirmation and Cancellation</strong></td>
@@ -198,7 +196,7 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="4"><strong>Admin:</strong> Support multiple roles and browse profiles, campsites, and uploaded images.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/2"><code>03.11.01</code></a>&nbsp;—&nbsp;Admin&nbsp;roles</td>
       <td><span>Existing&nbsp;profile&nbsp;system&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td><code>WhiteOnion157</code></td>
+      <td><code>junaidayesha92-code</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/6"><code>03.05.01</code></a>&nbsp;—&nbsp;Browse&nbsp;profiles</td>
@@ -220,7 +218,7 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="4"><strong>Admin:</strong> Remove campsites, images, ratings, and reviews through the corresponding admin screens.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/7"><code>03.01.01</code></a>&nbsp;—&nbsp;Remove&nbsp;campsites</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/10"><code>03.04.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/9"><code>03.03.01</code></a>&nbsp;—&nbsp;Remove&nbsp;images</td>
@@ -254,21 +252,20 @@ The following table outlines the planned implementation order, functionality, an
       <td rowspan="3"><strong>Entrant/Admin:</strong> Delete profiles and remove campsite owners after related functionality is established.</td>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/55"><code>01.08.01</code></a>&nbsp;—&nbsp;Delete&nbsp;entrant&nbsp;profile</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/54"><code>01.07.03</code></a>&nbsp;—&nbsp;Part&nbsp;3</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/8"><code>03.02.01</code></a>&nbsp;—&nbsp;Remove&nbsp;profiles</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/6"><code>03.05.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/4"><code>03.07.01</code></a>&nbsp;—&nbsp;Remove&nbsp;campsite&nbsp;owners</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/6"><code>03.05.01</code></a>&nbsp;—&nbsp;Phase&nbsp;4A</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/8"><code>03.02.01</code></a>&nbsp;—&nbsp;Phase&nbsp;5</span></td>
-      <td>TBD</td>
+      <td><code>WhiteOnion157</code></td>
     </tr>
   </tbody>
 </table>
-
 
 ### Part 3 Integration Updates
 
@@ -288,25 +285,25 @@ These items extend or verify notification functionality completed during Part 3.
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/43"><code>01.03.01</code></a>&nbsp;—&nbsp;Lottery&nbsp;win&nbsp;notifications</td>
       <td>Add device alerts for lottery winners while retaining notifications on the existing notifications screen.</td>
       <td><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/44"><code>01.03.02</code></a>&nbsp;—&nbsp;Lottery&nbsp;loss&nbsp;notifications</td>
       <td>Add device alerts for entrants who lose a lottery while retaining notifications on the existing notifications screen.</td>
       <td><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/48"><code>01.05.01</code></a>&nbsp;—&nbsp;Reservation&nbsp;confirmation</td>
       <td>Extend the existing confirmation event with device delivery during <a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/49"><code>01.05.02</code></a>, avoiding duplicate notifications.</td>
       <td><span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S1</code>&nbsp;—&nbsp;Shared&nbsp;Work</span><br><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/32"><code>02.10.02</code></a>&nbsp;—&nbsp;Notifications&nbsp;screen</td>
       <td>Verify that notifications remain visible when device alerts are disabled, and that owners can still inspect sent notifications and recipient details; update if needed.</td>
       <td><span><a href="https://github.com/CMPUT301F26Camply/camply-camping/issues/57"><code>01.10.01</code></a>&nbsp;—&nbsp;Phase&nbsp;1A</span></td>
-      <td>TBD</td>
+      <td><code>fkosmajac</code></td>
     </tr>
   </tbody>
 </table>
