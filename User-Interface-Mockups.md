@@ -40,12 +40,6 @@
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/107d09aa-0169-4b80-b2cf-81fba63ef0b6" />
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/4b1234d1-ba69-427c-a613-2e848fc4332f" />
 
-
-
-<p><img width="1000" alt="entrant-screen-descriptions-02" src="https://github.com/user-attachments/assets/f4086eca-5187-40fa-bd31-ec3287719e71" /></p>
-<p><img width="1000" alt="entrant-screen-descriptions-03" src="https://github.com/user-attachments/assets/84089a4f-a827-462a-b2a0-dee27643f18e" /></p>
-<p><img width="1000" alt="entrant-screen-descriptions-04" src="https://github.com/user-attachments/assets/3a89b9fc-ed60-450b-b132-b08136bb59b1" /></p>
-
 ## User Storyboard Sequences
 <img width="800" height="360" alt="admin_flow_1" src="https://github.com/user-attachments/assets/be818f72-bcd1-4940-89c6-a4c95741fc06" />
 <img width="800" height="200" alt="admin_flow_2" src="https://github.com/user-attachments/assets/0d2e0686-0390-48e4-ba3d-0c9d4dc26df9" />
