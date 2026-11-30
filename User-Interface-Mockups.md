@@ -51,7 +51,7 @@
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/2e4682d3-e6e6-4450-a328-51ed1cadc3d1" />
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4bcd9690-cd32-4e27-adaf-60ab0fb3fe16" />
-<p><img width="800" alt="entrant-03-lottery-entry" src="https://github.com/user-attachments/assets/2310de75-8989-473c-bc13-3a62dd7b11eb" /></p>
+<img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/25eee64c-2f6a-49d0-80da-b7f757add0ce" />
 <p><img width="800" alt="entrant-04-results-and-booking" src="https://github.com/user-attachments/assets/26e68d94-8639-4bbd-85a8-1842f1b4c50e" /></p>
 <p><img width="800" alt="entrant-05-reservations" src="https://github.com/user-attachments/assets/4ebbdb6e-b24b-49b1-bc48-cd6d823ae84c" /></p>
 <p><img width="800" alt="entrant-06-rate-stay" src="https://github.com/user-attachments/assets/dc890598-d709-43d4-a44c-f955e79f3838" /></p>
