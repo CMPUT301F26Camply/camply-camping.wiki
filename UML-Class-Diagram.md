@@ -1,1 +1,1 @@
-<img width="800" height="300" alt="UML diagram" src="https://github.com/user-attachments/assets/b1746e21-de86-4949-8eb9-5a44b1392749" />
+<img width="4150" height="9724" alt="camply-class-diagram_2" src="https://github.com/user-attachments/assets/4f28edb9-430a-4282-b7bf-84410a956cd3" />
