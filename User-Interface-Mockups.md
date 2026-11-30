@@ -49,7 +49,8 @@
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/f7521768-d918-4dae-883b-e82a2eab556f" />
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/00405095-f437-4848-8cc0-2257a4752511" />
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/4bcd9690-cd32-4e27-adaf-60ab0fb3fe16" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/2e4682d3-e6e6-4450-a328-51ed1cadc3d1" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4bcd9690-cd32-4e27-adaf-60ab0fb3fe16" />
 <p><img width="800" alt="entrant-03-lottery-entry" src="https://github.com/user-attachments/assets/2310de75-8989-473c-bc13-3a62dd7b11eb" /></p>
 <p><img width="800" alt="entrant-04-results-and-booking" src="https://github.com/user-attachments/assets/26e68d94-8639-4bbd-85a8-1842f1b4c50e" /></p>
 <p><img width="800" alt="entrant-05-reservations" src="https://github.com/user-attachments/assets/4ebbdb6e-b24b-49b1-bc48-cd6d823ae84c" /></p>
