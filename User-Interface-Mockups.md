@@ -49,7 +49,8 @@
 <img width="200" height="360" alt="image" src="https://github.com/user-attachments/assets/4b1234d1-ba69-427c-a613-2e848fc4332f" />
 
 ## User Storyboard Sequences
-<img width="800" height="360" alt="admin_flow_1" src="https://github.com/user-attachments/assets/be818f72-bcd1-4940-89c6-a4c95741fc06" />
+<img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/7e9f460d-03d4-49a7-9354-fb031937d892" />
+
 <img width="800" height="200" alt="admin_flow_2" src="https://github.com/user-attachments/assets/0d2e0686-0390-48e4-ba3d-0c9d4dc26df9" />
 <img width="800" height="300" alt="admin_flow_3" src="https://github.com/user-attachments/assets/fdded3da-28e4-4280-96c3-6ad95baf2d76" />
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/44335765-eea4-4def-a331-2a1252e7496e" />
