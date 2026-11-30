@@ -53,4 +53,4 @@
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4bcd9690-cd32-4e27-adaf-60ab0fb3fe16" />
 <img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/25eee64c-2f6a-49d0-80da-b7f757add0ce" />
 <img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/25470bff-779a-460a-b1c4-673746e64493" />
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/687750c5-d372-440b-a8c0-1108b09164e5" />
+<img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/687750c5-d372-440b-a8c0-1108b09164e5" />
